@@ -1,0 +1,22 @@
+#!/bin/bash
+
+# create a folder
+mkdir bash-project
+
+# go inside folder
+cd bash-project
+
+# create file
+touch file1 
+
+# to exit folder
+cd
+
+# to remove folder and file
+rm -rf bash-project
+
+# to check whether folder deleted or not
+ls 
+
+
+
