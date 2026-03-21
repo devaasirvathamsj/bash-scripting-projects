@@ -1,23 +1,54 @@
-# Bash Scripting Project
 
-This repository contains useful Bash scripts for Linux automation and DevOps practice.
+Overview
 
-# Scripts Included
-- **add_user.sh** → Create new user and assign group
-- **backup_logs.sh** → Backup system logs with timestamp
-- **monitor_disk.sh** → Check disk usage and alert if >80%
-- **cron_demo.sh** → Example of scheduled tasks
+This project contains two basic Bash scripts:
 
-# Usage
-```bash
-# Add new user to group
-bash scripts/add_user.sh deva developers
+# File & Folder Automation Script
+# System Health Monitoring Script
 
-# Backup logs from /var/log
-bash scripts/backup_logs.sh /var/log
+These scripts demonstrate basic Linux automation and system monitoring.
 
-# Monitor disk usage
-bash scripts/monitor_disk.sh
+### Project Features
+# File & Folder Automation
+Creates a directory
+Navigates into the directory
+Creates a file
+Deletes the directory and file
+Verifies deletion
+## System Monitoring
+Displays disk usage
+Shows memory usage
+Displays CPU core count
+Debug mode enabled
 
-# Cron demo (schedule a task)
-bash scripts/cron_demo.sh
+## Scripts Included
+# Script 1: File Automation
+#!/bin/bash
+
+mkdir bash-project
+cd bash-project
+touch file1
+cd
+rm -rf bash-project
+ls
+
+Script 2: System Monitoring
+#!/bin/bash
+
+set -x
+
+df -h
+free -h
+nproc
+
+# How to Run
+Step 1: Give permission
+chmod +x script.sh
+
+Step 2: Run the script
+./script.sh
+
+# Important Notes
+rm -rf is a dangerous command. Use carefully.
+set -x is used for debugging; avoid in production.
+Always verify your current directory using pwd before deleting files.
